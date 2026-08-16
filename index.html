@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notlar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-inner">
+        <h1>Notlar</h1>
+        <p class="subtitle">Fikirlerini, planlarını ve bilgilerini tek yerde topla.</p>
+
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Başlık, içerik, kategori veya etiket ara..."
+            autocomplete="off"
+            aria-label="Notlarda ara"
+          />
+        </div>
+
+        <div class="filters" id="categoryFilters" role="tablist" aria-label="Kategori filtreleri"></div>
+      </div>
+    </header>
+
+    <main class="content">
+      <div class="results-meta" id="resultsMeta"></div>
+      <div class="notes-grid" id="notesGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <h2>Sonuç</h2> bulunamadı</h2>
+        <p>Aramanla eşleşen bir not yok. Farklı bir kelime deneyebilir veya kategori filtresini sıfırlayabilirsin.</p>
+        <button id="clearButton" class="clear-button" type="button">Filtreleri temizle</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
